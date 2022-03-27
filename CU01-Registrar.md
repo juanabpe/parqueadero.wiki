@@ -21,10 +21,6 @@
 | -----| ---- |
 | 1. Registrar los datos entrada |  |
 | 2. Hacer click sobre botón "Guardar"| 3. Validar que los datos no estén vacíos  |
-| | 4. Validar que la fecha de nacimiento menor a hoy|
-| | 5. Validar la fecha de cita sea mayor a hoy|
-| | 6. Validar el tipo de fecha según la edad del paciente|
-| | 7. Generar el mensaje de creación de la cita. |
 
 ## Excepciones
 
