@@ -14,6 +14,7 @@
 | Precondiciones  | N/A|
 | Postcondiciones | N/A |
 | Mockup| ![mockupmedicos](https://user-images.githubusercontent.com/54365595/158921344-39c5005c-25cd-43b2-9d46-83deea3a56ba.png)|
+![mixscream](https://user-images.githubusercontent.com/100535295/160300544-5e66581f-13fc-4529-9145-caad15daa861.jpg)
 
 ## Flujo
 
