@@ -1,5 +1,5 @@
 
 | Código| Descripción | Usuario | Desarrollador | 
 |-------------------------|--------------------------------|-------------------------|--------------------------------|  
-| RQ01 | Construir una aplicación para la gestión de un Parqueadero. Se cuenta con 20 espacios para parqueo de vehículos. Se desea registrar la entrada y salida de un vehículo. Los datos para ingreso son placa, fecha y hora del ingreso, identificación del conductor. Para salir con la placa.| El usuario | El desarrollador |
+| RQ01 | La aplicación se usa para la gestión de un parqueadero, el cual tiene 20 espacios para vehículos, Para registrar la entrada de un vehículo se debe ingresar placa, fecha y hora del ingreso, identificación del conductor. Para registrar una salida, es con la placa.| El usuario | El desarrollador |
 
