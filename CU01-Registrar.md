@@ -4,9 +4,9 @@
 
 | Campo| Información|
 | -----| ---- |
-| Autor | Vinni - 17/03/2022 |
-| Nombre | Crear Cita |
-| Descripción | Crear una cita con los datos de nombre, identificación y fecha de Nacimiento del paciente, fecha de la cita y tipo de cita (Odontología, Medicina general y Medicina Pediátrica. ) |
+| Autor | Juanabpe - 27/03/2022 |
+| Nombre | Registrar |
+| Descripción | Construir una aplicación para la gestión de un Parqueadero. Se cuenta con 20 espacios para parqueo de vehículos. Se desea registrar la entrada y salida de un vehículo. Los datos para ingreso son placa, fecha y hora del ingreso, identificación del conductor. Para salir con la placa. |
 | Datos entrada| nombre, identificación y fecha de Nacimiento del paciente, fecha de la cita y tipo de cita |
 | Datos salida| N/A |
 | Actor | usuario |
