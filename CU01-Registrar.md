@@ -1,6 +1,6 @@
-Registrar entrada y salida de vehículos
+**Registrar entrada y salida de vehículos**
 
-Identificación
+**Identificación**
 
 | Campo| Información|
 | -----| ---- |
