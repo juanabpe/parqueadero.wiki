@@ -21,6 +21,8 @@
 | -----| ---- |
 | 1. Registrar los datos entrada |  |
 | 2. Hacer click sobre botón "Guardar"| 3. Validar que los datos no estén vacíos  |
+                                      | 4. Validar que la fecha sea igual a hoy   |
+                                      | 5. Imprimir mensaje de éxito              |
 
 ## Excepciones
 
