@@ -33,4 +33,3 @@
 |  | 3.2. Mensaje en pantalla "Datos vacíos"|
 |  | 3.3. Volver a la pantalla de crear cita|
 
-—----------------------------- - *-- - - - - - 
