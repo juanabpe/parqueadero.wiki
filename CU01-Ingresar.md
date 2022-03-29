@@ -25,10 +25,4 @@
 | |4. Validar que la fecha sea igual a hoy|
 | |5. Mostrar en pantalla el mensaje de éxito|  
 
-## Excepciones
 
-| Paso | Solución|
-| -----| ---- |
-| 3. Los datos no son vacíos | 3.1. No almaceno  |
-|  | 3.2. Mensaje en pantalla "Datos vacíos"|
-|  | 3.3. Volver a la pantalla de crear cita|
