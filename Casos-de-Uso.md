@@ -3,5 +3,5 @@
 
 | Código| Nombre corto | Prioridad | 
 |-------------------------|---------------|-------------------------|
-| [CU01](CU01-crear-cita) | Ingresar   | Alta | 
-| [CU02](CU01-crear-cita) | Salir   | Alta | 
+| [CU01](CU01-Ingresar) | Ingresar   | Alta | 
+| [CU02](CU01-Salir) | Salir   | Alta | 
