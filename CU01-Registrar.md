@@ -12,7 +12,7 @@
 | Requerimiento  base  | RQ01|
 | Precondiciones  | N/A|
 | Postcondiciones | N/A |
-| Mockup|![Ingresar](https://user-images.githubusercontent.com/100535295/160712932-9510854d-8e67-4344-a757-3bff589cd312.jpg) |
+| Mockup|![interfaz parqueadero](https://user-images.githubusercontent.com/100535295/160714541-ee000af0-10ca-4dca-9289-0d786b63499b.jpg)|
 | Autor | Juan Abril - 27/03/2022 |
 
 ## Flujo
