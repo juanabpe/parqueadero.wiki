@@ -4,7 +4,6 @@
 
 | Campo| Información|
 | -----| ---- |
-| Autor | Juanabpe - 27/03/2022 |
 | Nombre | Registrar |
 | Descripción | Construir una aplicación para la gestión de un Parqueadero. Se cuenta con 20 espacios para parqueo de vehículos. Se desea registrar la entrada y salida de un vehículo. Los datos para ingreso son placa, fecha y hora del ingreso, identificación del conductor. Para salir con la placa. |
 | Datos entrada| placa, fecha, hora del ingreso y identificación del conductor. |
@@ -14,7 +13,7 @@
 | Precondiciones  | N/A|
 | Postcondiciones | N/A |
 | Mockup|![parqueadero](https://user-images.githubusercontent.com/100535295/160300957-9d3caad7-84d8-43a9-bbe2-c42a235772b0.jpg)|
-
+| Autor | Juan Abril - 27/03/2022 |
 
 ## Flujo
 
