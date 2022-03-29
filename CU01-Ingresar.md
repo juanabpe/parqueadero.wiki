@@ -13,7 +13,6 @@
 | Precondiciones  | N/A|
 | Postcondiciones | N/A |
 | Mockup|![Ingresar](https://user-images.githubusercontent.com/100535295/160712932-9510854d-8e67-4344-a757-3bff589cd312.jpg)
-|
 | Autor | Juan Abril - 27/03/2022 |
 
 ## Flujo
