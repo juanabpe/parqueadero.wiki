@@ -3,6 +3,6 @@
 
 | Código| Nombre corto | Prioridad | 
 |-------------------------|---------------|-------------------------|
-| [CU01](CU01-Ingresar) | Ingresar  | Alta | 
-| [CU02](CU01-Salir) | Salir   | Alta | 
+| [CU01](CU01-Ingresar) | Ingresar vehículo. | Alta | 
+| [CU02](CU01-Salir) | Salir vehículo. | Alta | 
 
