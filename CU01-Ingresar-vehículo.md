@@ -5,7 +5,7 @@
 | Campo| Información|
 | -----| ---- |
 | Nombre | Ingresar |
-| Descripción | Construir una aplicación para la gestión de un Parqueadero. Se cuenta con 20 espacios para parqueo de vehículos. Se desea registrar la entrada y salida de un vehículo. Los datos para ingreso son placa, fecha y hora del ingreso, identificación del conductor. Para salir con la placa. |
+| Descripción |  Se desea registra la entrada  de un vehículo. Los datos para el ingreso son placa, fecha y hora del ingreso, identificación del conductor. |
 | Datos entrada| placa, fecha, hora del ingreso y identificación del conductor. |
 | Datos salida| Mensaje "Su vehículo se registró"|
 | Actor | usuario |
