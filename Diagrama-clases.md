@@ -1,2 +1,3 @@
-![diagrama parqueadero](https://user-images.githubusercontent.com/100535295/165138721-c262cb84-becb-42a9-b176-82411914b28f.jpg)
+
+![diagrama parqueadero](https://user-images.githubusercontent.com/100535295/168714946-86d5c3b0-adec-4cdc-b75d-be22f7e47468.jpg)
 
