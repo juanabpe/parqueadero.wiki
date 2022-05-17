@@ -7,7 +7,7 @@
 | Nombre | Salir vehículo|
 | Descripción | Se desea registrar la salida de un vehículo. El dato para la salida es la placa.  |
 | Datos entrada| placa. |
-| Datos salida| Mensaje  "Puede retirar su vehículo"|
+| Datos salida| Mensaje  "Puede retirar su vehículo" y el valor que debe pagar.|
 | Actor | usuario |
 | Requerimiento  base  | RQ01|
 | Precondiciones  | N/A|
