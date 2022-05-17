@@ -1,6 +1,6 @@
 **Proyecto Parqueadero**
 
-Aplicación para gestionar el ingreso y salida de vehículos en un parqueadero.  
+Aplicación para gestionar el ingreso y salida de vehículos en un parqueadero que cuenta con 20 cupos.  
 
 | Requerimientos | Versión |
 |------|-----|
