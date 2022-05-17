@@ -1,1 +1,0 @@
-Juan Antonio Abril Peña - Ingeniería de sistemas / Universidad Central - Dirigido por: Giovanny Briceño
