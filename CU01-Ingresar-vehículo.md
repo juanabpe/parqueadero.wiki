@@ -6,7 +6,7 @@
 | -----| ---- |
 | Nombre | Ingresar vehículo |
 | Descripción |  Se desea registra la entrada  de un vehículo al parqueadero. Los datos para el ingreso son placa, fecha y hora del ingreso, identificación del conductor. |
-| Datos entrada| placa, fecha, hora del ingreso y identificación del conductor. |
+| Datos entrada| placa, fecha, hora del ingreso e identificación del conductor. |
 | Datos salida| Mensaje "Su vehículo se registró"|
 | Actor | usuario |
 | Requerimiento  base  | RQ01|
