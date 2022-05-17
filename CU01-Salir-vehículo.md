@@ -4,7 +4,7 @@
 
 | Campo| Información|
 | -----| ---- |
-| Nombre | Salir vehículo|
+| Nombre | Registrar salida del vehículo|
 | Descripción | Se desea registrar la salida de un vehículo del parqueadero. El dato para la salida es la placa.  |
 | Datos entrada| placa. |
 | Datos salida| Mensaje  "Puede retirar su vehículo" y el valor que debe pagar.|
