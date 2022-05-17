@@ -8,8 +8,3 @@ Aplicación para gestionar el ingreso y salida de vehículos en un parqueadero q
 | GestorArchivos |1.0|
 
 
-Elaborado por: Juan Abril
-
-Dirigido por: Giovanny Briceño
-
-Institución: Universidad Central 
