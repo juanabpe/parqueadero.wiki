@@ -1,5 +1,3 @@
-**Registrar entrada y salida de vehículos**
-
 **Identificación**
 
 | Campo| Información|
