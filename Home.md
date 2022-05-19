@@ -6,6 +6,6 @@ Aplicación para gestionar el ingreso y salida de vehículos en un parqueadero q
 |------|-----|
 | JDK |1.8 o superior|
 | JCalendar |1.4 jar|
-| GestorArchivos |1.0|
+| GestorArchivos |2.0|
 
 
