@@ -24,7 +24,7 @@
 
 | Paso | Solución|
 | -----| ---- |
-| 3. Los datos no son vacíos | 3.1. No almaceno  |
-|  | 3.2. Mensaje en pantalla "Datos vacíos"|
-|  | 3.3. Volver a la pantalla de crear cita
+| 3. La placa digitada no está almacenada | 3.1. No almaceno  |
+|  | 3.2. Mensaje en pantalla "El vehículo no se encuentra registrado"|
+
 
