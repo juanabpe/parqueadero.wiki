@@ -20,4 +20,11 @@
 | 1. Registrar los datos entrada |  |
 | 2. Hacer click sobre botón "Guardar"| 3. Validar que los datos no estén vacíos  |
 | |4. Validar que la fecha sea igual a hoy|
-| |5. Mostrar en pantalla el mensaje de éxito|  
+| |5. Mostrar en pantalla el mensaje de éxito|  ## Excepciones
+
+| Paso | Solución|
+| -----| ---- |
+| 3. Los datos no son vacíos | 3.1. No almaceno  |
+|  | 3.2. Mensaje en pantalla "Datos vacíos"|
+|  | 3.3. Volver a la pantalla de crear cita
+
