@@ -20,7 +20,8 @@
 | 1. Registrar los datos entrada |  |
 | 2. Hacer click sobre botón "Guardar"| 3. Validar que los datos no estén vacíos  |
 | |4. Validar que la fecha sea igual a hoy|
-| |5. Mostrar en pantalla el mensaje de éxito|  
+| |5. Se guarda en archivo plano| 
+| |6. Mostrar en pantalla el mensaje de éxito|  
 
 
 
