@@ -24,7 +24,7 @@
 
 | Paso | Solución|
 | -----| ---- |
-| 3. La placa digitada no está almacenada | 3.1. No almaceno  |
-|  | 3.2. Mensaje en pantalla "El vehículo no se encuentra registrado"|
+| 3. La placa digitada no está almacenada | | 3.2. Mensaje en pantalla "El vehículo no se encuentra registrado"|  |
+
 
 
